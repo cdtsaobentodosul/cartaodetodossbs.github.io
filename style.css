@@ -1,0 +1,16 @@
+body {margin:0;font-family:Poppins,Arial}
+header{background:#009688;padding:20px 40px;display:flex;justify-content:space-between;align-items:center}
+.logo{height:55px}
+.btn-header{background:#00695c;color:white;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold}
+.hero{background:#0bbf6a;color:white;display:flex;justify-content:space-between;padding:40px 60px}
+.hero h1{color:#d6ff00}
+.tata{width:420px}
+.beneficios,.como-funciona,.depoimentos,.faq{text-align:center;padding:50px 20px}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{background:#fff;border:2px solid #009688;padding:20px;border-radius:8px;width:200px}
+.steps{display:flex;justify-content:center;gap:20px}
+.step{background:#fff;border:2px solid #00695c;padding:20px;border-radius:8px;width:200px}
+.slider{display:flex;gap:20px;justify-content:center}
+.dep{background:#eee;padding:20px;border-radius:8px;width:250px}
+footer{background:#004d40;color:white;text-align:center;padding:30px}
+.btn-footer{background:#009688;color:white;padding:12px 22px;border-radius:6px;text-decoration:none}
